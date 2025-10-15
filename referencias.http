@@ -1,0 +1,49 @@
+###
+GET http://localhost:4000/motoristas
+
+###
+
+POST http://localhost:4000/motoristas
+Content-Type: application/json
+
+{
+    "nome": "RENATO FRASSA",
+    "cnh": "86427610749",
+    "cidade": "FLORIANÓPOLIS"
+}
+
+###
+
+PUT http://localhost:4000/motoristas/
+Content-Type: application/json
+
+{
+    "nome": "",
+    "cidade": ""
+}
+
+###
+
+DELETE http://localhost:4000/motoristas/
+
+###
+GET http://localhost:4000/telefones
+
+###
+
+POST http://localhost:4000/telefones
+Content-Type: application/json
+
+{
+    "numero": "51998237210",
+    "id_motorista": ""
+}
+
+###
+
+PUT http://localhost:4000/telefones/
+Content-Type: application/json
+
+{
+    "numero": ""
+}
